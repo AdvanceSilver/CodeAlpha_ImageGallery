@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111615">
+  <meta name="description" content="Stillform — a collection of photographs, places and moments.">
+  <title>Stillform — Photo Gallery</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <header class="topbar glass">
+      <a class="brand" href="#gallery" aria-label="Stillform home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M5 25.5 14.2 10l5.1 8.1 3.5-5.2L31 25.5H5Z"
+              stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <circle cx="25.5" cy="9.5" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>stillform</span>
+      </a>
+
+      <nav class="top-links" aria-label="Main navigation">
+        <a href="#gallery" class="active">Gallery</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a class="top-note" href="#gallery">
+        <span class="live-dot"></span>
+        A collection of moments
+      </a>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-copy">
+          <p class="eyebrow">THE PHOTO COLLECTION</p>
+          <h1>See the world<br><span>in a different light.</span></h1>
+          <p class="intro-text">
+            A collection of places, details and moments worth taking a second look at.
+          </p>
+        </div>
+
+        <div class="intro-side glass">
+          <span class="side-label">COLLECTION NOTE</span>
+          <p>Look closer.<br>Stay a little longer.</p>
+          <span class="side-line"></span>
+          <span class="side-small">Photography / 2026</span>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">EXPLORE THE COLLECTION</p>
+            <h2>Selected photographs</h2>
+          </div>
+          <p class="photo-count"><span id="photoCount">12</span> photographs</p>
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter photographs">
+          <button class="filter-button active" data-filter="all" type="button">All photographs</button>
+          <button class="filter-button" data-filter="nature" type="button">Nature</button>
+          <button class="filter-button" data-filter="architecture" type="button">Architecture</button>
+          <button class="filter-button" data-filter="animals" type="button">Animals</button>
+          <button class="filter-button" data-filter="travel" type="button">Travel</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+      </section>
+
+      <section class="about-section glass" id="about">
+        <div>
+          <p class="eyebrow">ABOUT STILLFORM</p>
+          <h2>Every photograph<br>has a point of view.</h2>
+        </div>
+        <p>
+          Stillform is a simple space for discovering photographs. From quiet landscapes
+          to city details, each image offers a small reason to pause and look again.
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#gallery">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <path d="M5 25.5 14.2 10l5.1 8.1 3.5-5.2L31 25.5H5Z"
+              stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <circle cx="25.5" cy="9.5" r="2.3" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>stillform</span>
+      </a>
+      <p>Made for the moments worth noticing.</p>
+      <span class="copyright">© 2026 Stillform</span>
+    </footer>
+
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close glass-control" id="closeLightbox"
+      type="button" aria-label="Close image viewer">
+      <span>×</span>
+    </button>
+
+    <button class="lightbox-arrow previous glass-control" id="previousImage"
+      type="button" aria-label="Previous image">
+      <span class="arrow-symbol">‹</span>
+    </button>
+
+    <div class="lightbox-content">
+      <img id="lightboxImage" src="" alt="">
+      <div class="lightbox-caption">
+        <div>
+          <p id="lightboxCategory"></p>
+          <h2 id="lightboxTitle"></h2>
+        </div>
+        <span id="lightboxPosition"></span>
+      </div>
+    </div>
+
+    <button class="lightbox-arrow next glass-control" id="nextImage"
+      type="button" aria-label="Next image">
+      <span class="arrow-symbol">›</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
